@@ -32,7 +32,7 @@ const Hero = () => {
             whileHover={{ scale: 1.1 }}
             whileTap={{ scale: 0.95 }}
             onClick={() => setShowImageModal(true)}
-            src="/image/WhatsApp Image 2026-02-24 at 13.26.45.jpeg" 
+            src="./image/WhatsApp Image 2026-02-24 at 13.26.45.jpeg" 
             alt="Govind Kumar" 
             className="relative w-40 h-40 md:w-48 md:h-48 rounded-full object-contain mx-auto border-4 border-primary shadow-2xl cursor-pointer bg-white dark:bg-gray-800 p-2"
           />
@@ -69,7 +69,7 @@ const Hero = () => {
           <motion.a
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            href="/resume/Govind_Full.pdf"
+            href="./resume/Govind_Full.pdf"
             download="Govind_Kumar_CV.pdf"
             className="px-8 py-3 border-2 border-primary text-primary rounded-full font-medium flex items-center gap-2"
           >
@@ -116,7 +116,7 @@ const Hero = () => {
               initial={{ scale: 0.5, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               exit={{ scale: 0.5, opacity: 0 }}
-              src="/image/WhatsApp Image 2026-02-24 at 13.26.45.jpeg"
+              src="./image/WhatsApp Image 2026-02-24 at 13.26.45.jpeg"
               alt="Govind Kumar Full"
               className="max-w-full max-h-[90vh] object-contain rounded-2xl shadow-2xl"
               onClick={(e) => e.stopPropagation()}
